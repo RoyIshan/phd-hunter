@@ -314,30 +314,6 @@ phd-hunter/
 
 </details>
 
-## How it compares
-
-phd-hunter was inspired by [career-ops](https://github.com/career-ops-hq/career-ops) and [ai-job-search](https://github.com/ai-job-search-dev/ai-job-search), which do this for industry jobs. Both are far more mature and have far larger communities. If you are looking for an industry job, use one of them. For funded doctoral positions in Europe, this is what a general job tool does not do.
-
-| | **phd-hunter** | **career-ops** | **ai-job-search** |
-|---|---|---|---|
-| Built for | Funded PhDs in Europe | Industry roles, mostly tech | Industry roles, any country |
-| Sources | EURAXESS by research field, academic boards, university portals | 180+ preset companies, ATS feeds, 55+ board modules | None shipped; board skills you copy in |
-| Eligibility | Eight PhD gates: degree, credits, grades, language, MSCA mobility, funding rules | Level, pay, work-authorisation signal | Your own deal-breakers, plus a language gate |
-| People | Supervisor and group research, OpenAlex publication records | Hiring manager and recruiter discovery | Interviewer research |
-| Before an advert exists | Who publishes on a topic (OpenAlex); newly funded EU projects (CORDIS) | Funded-company discovery, `gambit` | Not in its README |
-| Documents | Academic CV, motivation letter, research proposal, referee note; Markdown and .docx | Designed ATS PDFs, cover letters, LaTeX export | LaTeX CV and letter, compiled and checked |
-| Fact check | `verify.py` flags anything not in your CV | A check in code (its own FAQ says it cannot judge every rewording) | By instruction |
-| Hostile adverts | By instruction | Not in its README | Code-level posting guard |
-| Review of drafts | A checklist run by the same agent, plus `verify.py` | An ATS check and a job-title check | A separate fresh-context reviewer agent |
-| Live form filling | No | Yes, stops before Submit | Not in its README |
-| Mail | Saved or exported mail in, unsent `.eml` out; a connector is read-only unless you ask for a draft | Opt-in Gmail plugin, `reply-watch`, follow-up cadence | `/gmail-sync`, follow-up drafts |
-| Tracking | CSV, `.ics` deadlines, offline HTML and terminal dashboards | Terminal dashboard, alpha web UI, funnel stats, `calibrate` | CSV, offline HTML report, Notion view |
-| Batch | Parallel headless workers | Parallel headless workers | Parallel scoring agents in `rank` |
-| Install | Clone; Python and `curl` only | One `npx` command; plugin, Docker and Windows docs | Private copy; Python, Bun and a LaTeX install |
-| AI CLIs | Claude Code tested; instruction files for Gemini, OpenCode, Cursor, Copilot and any `AGENTS.md` reader | About ten supported, including free and local models | Claude Code |
-
-<sub>career-ops and ai-job-search columns are taken from their READMEs in November 2026. Check their repositories for the current state.</sub>
-
 ## FAQ
 
 <details>
